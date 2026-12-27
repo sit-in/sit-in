@@ -1,16 +1,21 @@
-## Hi there 👋
+# 你好，我是 sitin / Hi, I'm sitin
 
-<!--
-**sit-in/sit-in** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是后端工程师和社区建设者，正在面向全球市场打造 AI 产品。
 
-Here are some ideas to get you started:
+I'm a backend engineer and community builder, building AI products for global markets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 正在做 / What I'm building
+
+[HiAPI](https://hiapi.ai) — 统一的 AI 图像、视频与大语言模型 API 平台。
+
+A unified AI image, video and LLM API platform.
+
+## 分享 / What I share
+
+AI 编程、Python、独立项目与面向全球市场的构建经验。
+
+AI coding, Python, side projects and experiences building for global markets.
+
+## 找到我 / Connect
+
+[X](https://x.com/sitinme) · [DEV Community](https://dev.to/sitinme)
